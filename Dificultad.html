@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/dificultad.css">
+    <title>Dificultad</title>
+</head>
+<body>
+    <script>
+        let codigoSecreto = "secreto"; // la palabra clave
+        let buffer = ""; // para ir guardando lo que escribe el usuario
+
+        document.addEventListener("keydown", function(e) {
+            // añadimos la letra presionada al buffer (en minúscula)
+            buffer += e.key.toLowerCase();
+
+    // verificamos si el buffer termina con la palabra secreta
+        if (buffer.endsWith(codigoSecreto)) {
+            window.location.href = "Secreto.html"; // abre la página
+        }
+
+        // opcional: limitar el buffer para que no crezca infinitamente
+        if (buffer.length > codigoSecreto.length) {
+            buffer = buffer.slice(-codigoSecreto.length);
+        }
+    });
+    </script>
+
+    <h1>Selecciona el nivel de dificultad</h1>
+
+    <div class="contenedor">
+        <!-- cuadro 1 -->
+        <div class="cuadro borde-facil">
+        <a href="Facil.html">
+            <img src="image/facil.gif" alt="facil">
+        </a>
+        <p>Dificultad Facil: palabras faciles y pistas evidentes.</p>
+    </div>
+
+        <!-- cuadro 2 -->
+        <div class="cuadro borde-normal">
+        <a href="Normal.html">
+            <img src="image/normal.gif" alt="normal">
+        </a>
+        <p>Dificultad Normal: palabras normales y pocas pistas evidentes.</p>
+    </div>
+
+        <!-- cuadro 3 -->
+        <div class="cuadro borde-dificil">
+            <a href="Dificil.html">
+                <img src="image/dificil.gif" alt="dificil">
+            </a>
+            <p>Dificultad Dificil: palabras complicadas y cero pistas evidentes.</p>
+        </div>
+    </div>
+
+    <!-- botón de regreso -->
+    <div class="volver">
+        <a href="index.html" class="boton">Regresar</a>
+    </div>
+</body>
+</html>

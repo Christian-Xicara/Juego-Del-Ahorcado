@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahorcado</title>
+<link rel="stylesheet" href="css/misterio.css">
+</head>
+<body>
+
+<h1>Juego de Ahorcado Dificultad Secreto</h1>
+
+<div id="juego">
+    <!-- Lado izquierdo -->
+    <div id="lado-izquierdo">
+        <canvas id="canvas" width="400" height="400"></canvas>
+        <div id="lineas-palabra"></div>
+        <div id="teclado"></div>
+    </div>
+
+    <!-- Lado derecho -->
+    <div id="lado-derecho">
+        <div class="cuadro" id="contador-intentos">Intentos: 0 / 7</div>
+        <div class="cuadro" id="input-palabra">
+            <input type="text" id="adivinar-palabra" placeholder="Escribe la palabra" maxlength="30">
+            <button id="verificar">Verificar</button>
+        </div>
+        <div class="cuadro" id="letras-usadas">Letras usadas: </div>
+    </div>
+</div>
+
+<!-- Modal -->
+<div id="modal">
+    <div id="modal-content">
+        <!-- El contenido se creará dinámicamente con JavaScript -->
+    </div>
+</div>
+
+<script src="script/Secreto.js"></script>
+</body>
+</html>
