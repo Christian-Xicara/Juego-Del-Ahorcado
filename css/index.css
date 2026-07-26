@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('../image/fondo1.jpg');
+    background-size: cover;
+    background-position: center;
+    font-family: Arial, sans-serif;
+    color: rgb(235, 237, 237);
+}
+
+.contenedor {
+    text-align: center;
+    padding: 60px;
+}
+
+h1 {
+    display: inline-block;
+    background: rgba(0,0,0,0.6);
+    padding: 30px 45px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.instrucciones {
+    background: rgba(0,0,0,0.5);
+    padding: 55px;
+    margin: 0 auto 60px auto;
+    width: 60%;
+    border-radius: 10px;
+    text-align: left;
+    font-size: 25px;
+}
+
+/* enlace con estilo de botón */
+a.boton {
+    display: inline-block;
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px 35px;
+    font-size: 20px;
+    text-decoration: none; /* quita el subrayado */
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+a.boton:hover {
+    background-color: #1eff00;
+}
